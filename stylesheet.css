@@ -1,0 +1,18 @@
+@font-face {
+    font-family: 'Neusa';
+    src: url('Neusa-Medium.woff2') format('woff2'),
+        url('Neusa-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Neusa';
+    src: url('Neusa-Regular.woff2') format('woff2'),
+        url('Neusa-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
